@@ -1,0 +1,183 @@
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal {
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  width: 90%;
+  max-width: 600px;
+  position: relative;
+}
+
+.close-btn {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: #666;
+}
+
+.close-btn:hover {
+  color: #ff00cc;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+input[type="text"] {
+  padding: 0.8rem;
+  /* border: 1px solid #ddd; */
+  border-radius: 4px;
+  font-size: 1rem;
+  width: 100%;
+}
+
+input:focus {
+  outline: none;
+  border-color: #019ac1;
+  box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.25);
+}
+
+/* input[type="text"]::placeholder {
+  color: #ffffff;
+} */
+
+
+button[type="submit"] {
+  background-color: #019ac1;
+  color: white;
+  padding: 0.8rem 1.5rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.2s;
+}
+
+button[type="submit"]:hover {
+  background-color: #019ac1;
+}
+
+input[name="name"] {
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+
+input[name="text"] {
+  min-height: 150px;
+  resize: vertical;
+  line-height: 1.6;
+  display: none;
+}
+
+textarea {
+  min-height: 200px;
+  resize: vertical;
+  line-height: 1.6;
+  padding: 1rem;
+  font-family: inherit;
+  font-size: 1rem;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  border: 1px solid #ff00cc;
+  color: #ffffff;
+  background-color: black;
+}
+
+textarea:focus {
+  outline: none;
+  border-color: #019ac1;
+  box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.25);
+}
+
+/* Writing_Block.css */
+.image-upload-input {
+  margin: 10px 0;
+}
+
+.image-previews {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 10px 0;
+}
+
+.image-preview {
+  position: relative;
+  width: 100px;
+  height: 100px;
+}
+
+.image-preview img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.remove-image-btn {
+  position: absolute;
+  top: -10px;
+  right: -10px;
+  background: #ff00cc;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+/* Стили для кастомной кнопки */
+.custom-file-button {
+  display: inline-block;
+  padding: 10px 15px;
+  background-color: #f0f0f0;
+  color: #333;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  margin-top: 10px;
+}
+
+.custom-file-button:hover {
+  background-color: #e0e0e0;
+  border-color: #999;
+}
+
+/* Стили для отображения количества файлов */
+.file-count {
+  margin-top: 5px;
+  font-size: 12px;
+  color: #666;
+}
+
+/* Дополнительные стили для превью */
+.image-previews {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 10px 0;
+}

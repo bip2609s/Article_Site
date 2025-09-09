@@ -1,0 +1,45 @@
+.notification {
+    position: fixed;
+    top: 20px;
+    left: 50%; /* Центрирование по горизонтали */
+    transform: translateX(-50%); /* Точное центрирование */
+    padding: 15px 25px;
+    border-radius: 5px;
+    color: white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+    animation: slideDown 0.5s, fadeOut 0.5s 2.5s forwards;
+    max-width: 80%; /* Чтобы не растягивалось на весь экран */
+    text-align: center; /* Центрирование текста */
+  }
+  
+  .notification.success {
+    background-color: #367ebd;
+  }
+  
+  .notification.error {
+    background-color: #ff00cc;
+  }
+  
+  /* Новая анимация - появляется сверху */
+  @keyframes slideDown {
+    from { 
+      transform: translate(-50%, -100%); /* Центрирование + смещение вверх */
+      opacity: 0;
+    }
+    to { 
+      transform: translate(-50%, 0); /* Только центрирование по X */
+      opacity: 1;
+    }
+  }
+  
+  @keyframes fadeOut {
+    from { 
+      opacity: 1;
+      transform: translate(-50%, 0); /* Сохраняем центрирование */
+    }
+    to { 
+      opacity: 0;
+      transform: translate(-50%, -50%); /* Плавно уходит вверх */
+    }
+  }

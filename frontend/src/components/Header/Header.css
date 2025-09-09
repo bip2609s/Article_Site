@@ -1,0 +1,74 @@
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal {
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  position: relative;
+  min-width: 400px;
+}
+
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+.auth-switch {
+  margin-bottom: 1rem;
+  display: flex;
+  gap: 1rem;
+}
+
+.auth-switch button {
+  font-family: 'Tektur', sans-serif;
+  padding: 0.5rem 1rem;
+  border: none;
+  background: #eee;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.auth-switch button.active {
+  font-family: 'Tektur', sans-serif;
+  background: #019ac1;
+  color: white;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+input {
+    padding: 0.5rem;
+    border: 1px solid #ff00cc;
+    border-radius: 4px;
+    background-color: #000000;
+    color: white;
+}
+
+button[type="submit"] {
+  font-family: 'Tektur', sans-serif;
+  background: #019ac1;
+  color: white;
+  padding: 0.5rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
